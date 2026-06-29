@@ -1,0 +1,36 @@
+{
+  "id": "prevention-info-open-compliance-001",
+  "title": "Source-license, provenance & \"not medical advice\" editorial policy specification",
+  "project": "prevention-info-open",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["health", "cancer-prevention", "public-health", "licensing", "content"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Prevention-Info-Open produces plain-language, primary-source-cited public education on the three highest-impact modifiable cancer-risk areas (tobacco, HPV, UV/sun). It sits inside the Elyos cancer track and is bound by its guardrails: open-access/aggregate/de-identified data only (no controlled-access, patient-level, or genomic data); per-source license verification before any reuse; no medical advice (education-only + 'not medical advice' + credentialed expert and patient-advocate review); and provenance on every assertion. The most reusable sources are U.S. federal works (public domain), while the most globally authoritative (WHO/IARC) are CC BY-NC-SA 3.0 IGO and therefore incompatible with this project's CC-BY-4.0 output if their text is reproduced. This cold-start task writes the authoritative policy that every later source-vetting, authoring, and review task must implement and be tested against, BEFORE any health content is created. No distribution partner or credentialed reviewer is yet secured.",
+  "objective": "Write the binding editorial / source-license / provenance policy specification: the verbatim cancer-track guardrails, the per-source reuse model (text vs facts-only vs cite-only) with public-domain-first prose and WHO/IARC handled facts-only/cite-only, the per-assertion provenance record, the 'not medical advice' framing, the reading-level and accessibility targets, the causation-scope and government-endorsement rules, and the credentialed-expert + patient-advocate sign-off gate (including the HPV vaccine-confidence framing check) that all later tasks and CI gates enforce.",
+  "acceptanceCriteria": [
+    "Encodes the cancer-track guardrails verbatim: open-access/aggregate/de-identified data only; no controlled-access, patient-level, or genomic data (TCGA/CPTAC/COSMIC/OncoKB out of scope); per-source license verification before reuse; no medical advice; provenance on every assertion",
+    "Defines the per-source reuse flag (text | facts-only | cite-only) and the rule that public-domain federal sources are the basis for reusable prose while WHO/IARC (CC BY-NC-SA 3.0 IGO) and all-rights-reserved society sources are facts-only/cite-only and never reproduced as text in the CC-BY-4.0 output",
+    "Specifies the per-assertion provenance record (sourceId(s), citation, retrievalDate, license, lastVerified, validUntil, consensusNote, causationScope) that CI citation-coverage and staleness gates will enforce",
+    "Mandates the persistent 'not medical advice / talk to a clinician or local authority' framing, the government-endorsement disclaimer, the embedded-third-party-media exclusion, and the causation-scope constraint (no claim beyond what the source states)",
+    "Sets the reading-level target (Flesch-Kincaid grade <= 8) and accessibility target (WCAG 2.2 AA) as enforceable gates",
+    "Requires credentialed-expert (preventive-medicine/oncology physician + vertical specialist such as a dermatologist for UV) AND patient-advocate sign-off before any public-facing content publishes, including an explicit HPV vaccine-confidence / non-hesitancy framing check",
+    "Reviewed and signed off by a credentialed expert and a patient advocate (recorded in the signoff ledger)"
+  ],
+  "resources": [
+    "planning/projects/prevention-info-open/PLAN.md",
+    "planning/ROADMAP.md",
+    "CLAUDE.md",
+    "docs/good-deed-definition.md",
+    "packages/schema/src/schemas.ts"
+  ],
+  "output": "A reviewed policy-specification document (the editorial / source-license / provenance charter) defining the cancer-track guardrails, the per-source reuse model, the per-assertion provenance record, the 'not medical advice' framing, the reading-level/accessibility targets, and the expert + advocate sign-off gate - the contract that the content schema (prevention-info-open-schema-002), the CI gates (prevention-info-open-ci-004), and all source-vetting/authoring/review tasks implement and are verified against.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}
