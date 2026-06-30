@@ -1,0 +1,34 @@
+{
+  "id": "prevention-info-open-i18n-024",
+  "title": "Additional language localizations",
+  "project": "prevention-info-open",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["health", "cancer-prevention", "public-health", "i18n", "translation", "content"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "translation",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "Following the first bilingual-reviewed localization (prevention-info-open-i18n-016), additional language localizations extend the reach of the reviewed content. Each additional language is gated on the same bilingual-expert-review requirement: no machine-only translation ships. Languages are prioritized by distribution-partner audience need. Each localization must re-pass citation-coverage, readability (per-language target), and WCAG 2.2 AA accessibility gates. Gated on M6 (gated expansion process for new languages in ops-019).",
+  "objective": "Produce additional language localizations of the published content using the translation pipeline (prevention-info-open-i18n-016), with each localization gated on bilingual expert review for fidelity and patient-advocate review for clarity, and each re-passing all CI quality gates. Languages prioritized by distribution-partner audience need.",
+  "acceptanceCriteria": [
+    "Each additional language localization uses the established translation pipeline (prevention-info-open-i18n-016); all citation/provenance links preserved in localized Article records",
+    "No machine-only translation ships for any language; each localization reviewed by a bilingual expert (fluent in both English and the target language, with health-literacy expertise) for accuracy and fidelity; sign-off recorded in the signoff ledger (role: bilingual)",
+    "A patient advocate (or bilingual community reviewer) reviews each localization for clarity and accessibility to the target audience; sign-off recorded",
+    "Each localized version re-passes citation-coverage (100%), readability (per-language plain-language target), and WCAG 2.2 AA accessibility CI gates",
+    "Language selection justified by distribution-partner audience need; gated expansion approval recorded per ops-019",
+    "Translation records for each language conform to the Translation schema"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/prevention-info-open-i18n-016.json",
+    "tasks/prevention-info-open-ops-019.json",
+    "tasks/prevention-info-open-compliance-001.json"
+  ],
+  "output": "Additional bilingually-reviewed language localizations of the published content, each with expert-fidelity and advocate sign-offs recorded, and all CI gates green for each localized version.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

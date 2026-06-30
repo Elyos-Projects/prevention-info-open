@@ -1,0 +1,33 @@
+{
+  "id": "prevention-info-open-topic-000",
+  "title": "Pilot vertical + distribution-partner-profile selection (scored; gates M2+)",
+  "project": "prevention-info-open",
+  "type": "research",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["health", "cancer-prevention", "public-health", "project-management"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Prevention-Info-Open will cover tobacco, HPV, and UV/sun cancer-risk education, but no distribution partner, pilot audience, or credentialed reviewer is yet secured. Before committing content-authoring resources, the project must score candidate verticals and distribution-partner profiles so the highest-value combination is chosen. UV/sun is proposed as the pilot vertical (lowest controversy, strongest public-domain source base), but this must be ratified with documented rationale. Simultaneously, a dated partner-acquisition plan (expert by 2026-10-31; partner by 2027-01-31) and a build-vs-mothball/pivot decision rule must be recorded so the project never ships unreviewed health content to no real audience.",
+  "objective": "Produce a scored, rationale-supported decision record that: (1) selects or shortlists the pilot vertical (UV/sun vs. tobacco vs. HPV) with a fixed decision date of 2026-08-31; (2) scores candidate distribution-partner profiles (FQHC / library system / advocacy org / public-health dept) on speed to a real audience, willing steward, and ability to run an aggregate/anonymous outcome measure; (3) records the dated partner-acquisition plan and the build-vs-mothball/pivot decision rule gating M5.",
+  "acceptanceCriteria": [
+    "Scores candidate verticals (UV/sun, tobacco, HPV) against: strength and availability of public-domain source base, controversy and misinformation load, and reviewer availability; records UV as the recommended pilot (or a shortlist) with rationale",
+    "Sets a fixed pilot-vertical decision date of 2026-08-31 and documents what triggers a shortlist override",
+    "Scores candidate distribution-partner profiles (FQHC / library system / advocacy org / public-health dept) on speed to a real audience, willing steward, and ability to run an aggregate/anonymous outcome measure",
+    "Records the dated partner-acquisition plan: credentialed expert secured by 2026-10-31; distribution partner secured by 2027-01-31",
+    "Documents the build-vs-mothball/pivot decision rule: if no partner secured by ~2027-03-31, the project either pivots (donates to OER/health-literacy library) or mothballs - recorded in governance",
+    "Document is reviewed and approved by the Maintainer before M1 work begins"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md"
+  ],
+  "output": "A scored decision record (Markdown document) covering: pilot-vertical selection with rationale and fixed decision date; distribution-partner-profile scoring matrix; dated partner-acquisition plan; and the build-vs-mothball/pivot decision rule. Becomes the dependency for all M1-M2 content tasks.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "prevention-info-open-claims-007",
+  "title": "UV/sun evidence extraction: provenanced claim set (facts-only-safe)",
+  "project": "prevention-info-open",
+  "type": "data",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["health", "cancer-prevention", "public-health", "uv", "content", "provenance"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "With the UV/sun source registry license-verified (prevention-info-open-sources-006), atomic health claims can be extracted into structured Claim records that will serve as the sole basis for authoring UV explainers in M2. Each Claim must carry sourceIds[], citation, retrievalDate, validUntil, consensusNote, and causationScope; claims from WHO/IARC (facts-only sources) must be restated as original plain-language facts, never as verbatim WHO/IARC prose. The CI citation-coverage gate must pass (100% of claims resolvable) and the license linter must pass (no NC/SA/ARR text reuse). Expert spot-check required. Depends on prevention-info-open-sources-006.",
+  "objective": "Extract a complete, provenanced UV/sun claim set covering the key prevention messages (UV radiation as a cause of skin cancer, types of UV exposure including indoor tanning, sun-safe behaviors, SPF and protective clothing guidance from public-domain federal sources) as structured Claim records conforming to the Claim schema, with 100% citation coverage, facts-only handling of WHO/IARC sources, and causation language constrained to what each source states.",
+  "acceptanceCriteria": [
+    "Atomic assertions extracted as Claim records with sourceIds[] (at least one resolvable Source per claim), citation, retrievalDate, validUntil, consensusNote, and causationScope fields populated",
+    "Claims from WHO/IARC sources are restated as non-copyrightable facts in original plain language - no verbatim WHO/IARC prose is present in any Claim text field",
+    "Causation language in every Claim is constrained to what the cited source states; no claim exceeds the source's causation scope (e.g., no 'UV causes cancer' where the source states 'UV is a risk factor for')",
+    "100% of Claim records carry at least one resolvable Source record; CI citation-coverage checker reports 100% and passes",
+    "License-compatibility linter passes on the claim set: no Claim derived from a facts-only or cite-only source is flagged as reused text",
+    "A credentialed expert (preventive-medicine/oncology physician or dermatologist) spot-checks a sample of claims for accuracy against the cited sources and approves the claim set before M2 authoring begins"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "tasks/prevention-info-open-compliance-001.json",
+    "tasks/prevention-info-open-schema-002.json",
+    "tasks/prevention-info-open-sources-006.json"
+  ],
+  "output": "A completed, license-linter-passing and citation-coverage-passing UV/sun Claim dataset (JSON records conforming to the Claim schema) covering all key UV cancer-prevention messages, with full provenance fields and facts-only handling of WHO/IARC sources, ready for plain-language authoring in prevention-info-open-author-008.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

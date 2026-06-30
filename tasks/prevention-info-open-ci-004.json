@@ -1,0 +1,37 @@
+{
+  "id": "prevention-info-open-ci-004",
+  "title": "CI quality gates: license-compatibility, citation-coverage, link-check, staleness, readability, a11y",
+  "project": "prevention-info-open",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["health", "cancer-prevention", "public-health", "ci", "compliance", "licensing"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "The editorial/provenance policy (prevention-info-open-compliance-001) specifies six CI quality gates that make it mechanically impossible to ship non-compliant health content. These gates enforce the cancer-track guardrails: license-compatibility (no NC/SA/ARR text reuse in CC-BY output), citation-coverage (100% - every assertion has a resolvable source), link-check (no dead authority links), staleness/currency (no claim past validUntil), readability (Flesch-Kincaid grade <= 8), and accessibility (WCAG 2.2 AA). Depends on prevention-info-open-schema-002 (content model) and prevention-info-open-repo-003 (CI skeleton). This is riskTier:high because a bug in these gates is the last automated defense before non-compliant health content could reach the public.",
+  "objective": "Implement and wire into CI the six quality-gate scripts specified in the editorial policy: (1) license-compatibility linter that fails the build if any claim from an NC/SA/ARR source is marked reuse:text; (2) citation-coverage checker that fails on any assertion missing a resolvable Source; (3) link-checker that flags dead or redirected authority URLs and records archived snapshots; (4) staleness/currency checker that flags or withholds any claim past validUntil; (5) readability scorer (Flesch-Kincaid) that fails if any article exceeds grade 8; (6) automated WCAG 2.2 AA accessibility check on rendered output.",
+  "acceptanceCriteria": [
+    "License-compatibility linter: build fails if any Claim record references a Source with reuse:facts-only or reuse:cite-only AND the Claim is marked as reused text; reports per-source reuse compliance in CI output",
+    "Citation-coverage checker: build fails on any Claim or Article lacking at least one attached, resolvable Source record; reports coverage percentage; target is 100%",
+    "Staleness/currency checker: build flags and withholds any Claim whose validUntil date has passed; reports in-window percentage; withheld claims block publication of the article referencing them",
+    "Link-checker: flags dead or redirected authority source URLs; retrieval dates and archived snapshot URLs are recorded alongside each Source; CI reports link-check results without blocking on transient network errors (configurable retry)",
+    "Readability scorer: computes Flesch-Kincaid grade for each Article; CI fails if any article exceeds grade 8; reports per-article scores",
+    "Accessibility checker: runs automated WCAG 2.2 AA checks (e.g., axe-core or pa11y) on the rendered static-site output; CI fails on any Level A or AA violation",
+    "All six gates run in GitHub Actions on every PR; each gate has at least one passing and one failing fixture test; pnpm build && pnpm test && pnpm lint pass"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "tasks/prevention-info-open-compliance-001.json",
+    "tasks/prevention-info-open-schema-002.json",
+    "tasks/prevention-info-open-repo-003.json",
+    "CLAUDE.md"
+  ],
+  "output": "A merged PR adding all six CI quality-gate scripts (license-compatibility, citation-coverage, link-check, staleness, readability, a11y) wired into GitHub Actions, with fixture tests for each gate and all existing CI green.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

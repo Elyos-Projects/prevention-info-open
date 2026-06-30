@@ -1,0 +1,35 @@
+{
+  "id": "prevention-info-open-ops-019",
+  "title": "Re-verification cadence + link/staleness monitoring + maintenance rotation + gated-expansion process",
+  "project": "prevention-info-open",
+  "type": "maintenance",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["health", "cancer-prevention", "public-health", "maintenance", "sustainability", "governance"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Post-distribution (M5), the project must be sustainably maintained: authority guidance changes (HPV vaccination schedules, cervical-screening intervals, UV evidence updates), source URLs go dead, and new verticals/languages need a controlled expansion path. The re-verification cadence was defined in the review-gate spec (prevention-info-open-reviewgate-005) and must now be operationalized with named owners, monitoring tooling, and a documented gated process for expansion. Outcomes must be tracked with the partner as aggregate/anonymous. Depends on prevention-info-open-handoff-018.",
+  "objective": "Document and stand up the full post-delivery sustainability infrastructure: (1) re-verification cadence (defined interval + on-guidance-change trigger, re-check against current authority guidance, re-sign-off); (2) link/staleness monitoring (CI-based + scheduled); (3) named maintenance rotation; (4) partner outcome tracking (aggregate/anonymous); (5) gated expansion process for new verticals (alcohol, radon, etc.) or languages.",
+  "acceptanceCriteria": [
+    "Re-verification cadence defined: a specific interval (e.g., every 6 months) AND a trigger on any known major guidance change from an authority source; stale content is withheld until re-verified and re-signed-off by a credentialed expert + advocate",
+    "Link/staleness monitoring operational: CI staleness gate runs on a schedule (not just on PRs); dead-link checker runs at defined frequency; reports surfaced to the maintenance rotation",
+    "Named maintenance rotation documented: at least one named person or role responsible for CI gate monitoring, link-check triage, guidance-change watch, and re-verification coordination",
+    "Outcomes tracking with the partner confirmed: aggregate/anonymous outcome signals collected at defined intervals with the steward; summary recorded in governance/outcomes log; no PII in the repo",
+    "Gated expansion process documented: adding a new vertical (alcohol, radon, diet/obesity, hepatitis B/C) or a new language follows the same gated path (source-vetting -> provenanced claims -> authoring -> expert + advocate (or bilingual) sign-off); no shortcut path exists; expansion decisions recorded in governance",
+    "Document reviewed and approved by the Maintainer and a credentialed expert"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "tasks/prevention-info-open-reviewgate-005.json",
+    "tasks/prevention-info-open-handoff-018.json",
+    "tasks/prevention-info-open-ci-004.json"
+  ],
+  "output": "A sustainability and maintenance governance document covering the re-verification cadence, link/staleness monitoring setup, named maintenance rotation, partner outcome-tracking plan, and the gated expansion process for new verticals/languages - the ongoing governance contract for M6.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

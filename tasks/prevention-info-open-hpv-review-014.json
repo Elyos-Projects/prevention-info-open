@@ -1,0 +1,34 @@
+{
+  "id": "prevention-info-open-hpv-review-014",
+  "title": "HPV expert + advocate review & sign-off (incl. vaccine-confidence framing check)",
+  "project": "prevention-info-open",
+  "type": "maintenance",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["health", "cancer-prevention", "public-health", "hpv", "content", "governance"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "The HPV explainer set (prevention-info-open-hpv-013) must pass the two-signature human gate before publication. The HPV vertical carries the highest misinformation risk in the project: vaccine hesitancy is organized and active, and incorrect framing can amplify myths. The review-gate spec (prevention-info-open-reviewgate-005) requires an explicit vaccine-confidence / non-hesitancy framing check as part of the HPV review. A credentialed preventive-medicine/oncology physician AND a patient advocate must both sign off. Depends on prevention-info-open-hpv-013.",
+  "objective": "Coordinate the expert + advocate review of the HPV explainer set: submit drafts to a credentialed preventive-medicine/oncology physician and a patient advocate; conduct the mandatory vaccine-confidence / non-hesitancy framing check; track and apply all requested changes; re-review after changes; record both sign-offs in the signoff ledger.",
+  "acceptanceCriteria": [
+    "A credentialed preventive-medicine/oncology physician reviews all HPV explainers for accuracy, safety, causation scope, and currency-sensitive claim validity (vaccination schedule, screening intervals); sign-off recorded in the signoff ledger",
+    "An explicit vaccine-confidence / non-hesitancy framing check is conducted: does the content build confidence in HPV vaccination based on evidence? Does it avoid amplifying or platforming debunked anti-vaccine claims? Any instance of 'both-sides' framing on settled vaccine science is corrected before sign-off",
+    "A patient advocate reviews all HPV explainers for framing, clarity, dignity, and usefulness; sign-off recorded in the signoff ledger (role: advocate, date, decision: approved)",
+    "All reviewer-requested changes applied and re-reviewed before final sign-off; change log in the review record",
+    "Both sign-offs (expert + advocate) recorded in the signoff ledger before the HPV vertical is published; no HPV explainer publishes without this task completing",
+    "All CI gates remain green after any changes applied during review"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/prevention-info-open-compliance-001.json",
+    "tasks/prevention-info-open-reviewgate-005.json",
+    "tasks/prevention-info-open-hpv-013.json"
+  ],
+  "output": "Signoff ledger entries (Review records) for all HPV explainers, with both expert and patient-advocate sign-offs recorded (decision: approved) and the vaccine-confidence framing check explicitly documented, and the HPV vertical cleared for publication.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

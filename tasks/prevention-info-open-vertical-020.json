@@ -1,0 +1,33 @@
+{
+  "id": "prevention-info-open-vertical-020",
+  "title": "Alcohol & cancer-risk explainer set",
+  "project": "prevention-info-open",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["health", "cancer-prevention", "public-health", "alcohol", "content"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "Alcohol is a Group 1 carcinogen (IARC) and a significant modifiable cancer-risk factor. This is a backlog vertical, gated on M6 (the gated expansion process defined in prevention-info-open-ops-019). It follows the same full pipeline as UV/tobacco/HPV: source vetting (NCI, CDC, IARC Monograph on alcohol - facts-only for IARC), provenanced claim extraction, plain-language authoring at FK grade <= 8, 100% citation coverage, 'not medical advice' framing, and expert + advocate sign-off before publication. The gated expansion process (ops-019) must approve the vertical before work begins.",
+  "objective": "Execute the full alcohol vertical content pipeline following the gated expansion process: source vetting and registry entry, provenanced claim extraction (facts-only for IARC), plain-language Article authoring at FK grade <= 8 with 100% citation coverage and 'not medical advice' framing, all CI gates passing, and expert + advocate sign-off before publication.",
+  "acceptanceCriteria": [
+    "Gated expansion process (prevention-info-open-ops-019) approved before work begins; source vetting plan documented",
+    "All alcohol authority sources vetted and recorded in the registry with correct reuse flags; IARC Monograph on alcohol flagged reuse:facts-only; license linter passes",
+    "Provenanced Claim records extracted covering: alcohol as a Group 1 carcinogen, cancer types linked to alcohol (head/neck, esophageal, liver, colorectal, breast), dose-response evidence; all causation language constrained to cited source scope",
+    "Plain-language Article records authored at FK grade <= 8, 100% citation coverage, 'not medical advice / talk to a clinician' framing, no personalized advice or product recommendation; all CI gates green",
+    "Expert (preventive-medicine/oncology physician) AND patient advocate review and sign-off recorded in the signoff ledger before publication",
+    "Content does not platform debunked claims about alcohol; uses consensus-only framing from authority sources"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/prevention-info-open-compliance-001.json",
+    "tasks/prevention-info-open-ops-019.json"
+  ],
+  "output": "A completed alcohol cancer-risk vertical: vetted source registry entries, provenanced Claim dataset, and plain-language Article set, all CI gates green and expert + advocate signed-off, published via the gated expansion process.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

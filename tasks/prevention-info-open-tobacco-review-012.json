@@ -1,0 +1,34 @@
+{
+  "id": "prevention-info-open-tobacco-review-012",
+  "title": "Tobacco expert + advocate review & sign-off",
+  "project": "prevention-info-open",
+  "type": "maintenance",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["health", "cancer-prevention", "public-health", "tobacco", "content", "governance"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "The tobacco explainer set (prevention-info-open-tobacco-011) must pass the two-signature human gate before publication: a credentialed preventive-medicine/oncology physician AND a patient advocate must both sign off, per the review-gate spec (prevention-info-open-reviewgate-005) and the editorial policy (prevention-info-open-compliance-001). No tobacco content publishes without both sign-offs recorded in the ledger. The tobacco vertical has particular risk around vaping guidance (evolving authority guidance) and cessation framing (must not constitute medical advice). Depends on prevention-info-open-tobacco-011.",
+  "objective": "Coordinate the expert + advocate review of the tobacco explainer set: submit drafts to a credentialed preventive-medicine/oncology physician and a patient advocate; track and apply all requested changes; re-review after changes; record both sign-offs in the signoff ledger. Particular review focus: vaping/e-cigarette content currency and scope; cessation framing does not constitute medical advice; causation language within source scope.",
+  "acceptanceCriteria": [
+    "A credentialed preventive-medicine/oncology physician reviews all tobacco explainers for accuracy, safety, causation scope, and vaping/e-cigarette content currency; sign-off recorded in the signoff ledger (credential, role: expert, date, decision: approved)",
+    "A patient advocate reviews all tobacco explainers for framing, clarity, dignity, and usefulness; sign-off recorded in the signoff ledger (role: advocate, date, decision: approved)",
+    "All reviewer-requested changes applied and re-reviewed before final sign-off; change log in the review record",
+    "Vaping/e-cigarette content confirmed to scope: covers only what CDC and the Surgeon General explicitly state; currency windows (validUntil) set appropriately given evolving guidance",
+    "Cessation framing confirmed to be education-only: points to authority resources and cessation support lines, does not prescribe a cessation method or constitute medical advice",
+    "Both sign-offs (expert + advocate) recorded before the tobacco vertical is published; all CI gates remain green after changes"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/prevention-info-open-compliance-001.json",
+    "tasks/prevention-info-open-reviewgate-005.json",
+    "tasks/prevention-info-open-tobacco-011.json"
+  ],
+  "output": "Signoff ledger entries (Review records) for all tobacco explainers, with both expert and patient-advocate sign-offs recorded (decision: approved), and the tobacco vertical cleared for publication.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

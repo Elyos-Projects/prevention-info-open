@@ -1,0 +1,35 @@
+{
+  "id": "prevention-info-open-schema-002",
+  "title": "Source / Claim / Article / Review content model + JSON Schema",
+  "project": "prevention-info-open",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["health", "cancer-prevention", "public-health", "schema", "content"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Prevention-Info-Open's compliance model (prevention-info-open-compliance-001) specifies a machine-readable provenance record for every assertion and a per-source reuse flag. Before any evidence extraction or authoring can begin, those contracts must be encoded as JSON Schema definitions that CI gates and authoring tooling can validate against. The four core record types are: Source (with license, reuse flag, lastVerified, validUntil), Claim/Assertion (with sourceIds, causationScope, consensusNote), Article/Explainer (with claimRefs, readingLevel, notMedicalAdvice), and Review (reviewer credential, role, decision, signoff). Depends on prevention-info-open-compliance-001.",
+  "objective": "Author and merge a TypeScript/ESM package (MIT) that exports JSON Schema definitions and TypeScript types for the four core content records - Source, Claim, Article, Review, and Translation - as specified in the editorial/provenance policy (prevention-info-open-compliance-001). Schemas must be strict (additionalProperties: false) and encode all provenance fields, the reuse flag enum, the riskTier gate, and the 'notMedicalAdvice' boolean so that CI validators and authoring tooling can enforce the policy mechanically.",
+  "acceptanceCriteria": [
+    "Source schema includes: id, publisher, title, url, retrievalDate, jurisdiction, license, legalStatus, reuse (enum: text | facts-only | cite-only), lastVerified, validUntil, notes; additionalProperties: false",
+    "Claim/Assertion schema includes: id, text, sourceIds (array, minItems 1), citation, retrievalDate, consensusNote, causationScope; all provenance fields required; additionalProperties: false",
+    "Article/Explainer schema includes: id, vertical (enum: tobacco | hpv | uv), title, readingLevel, claimRefs (array), notMedicalAdvice (const: true), lastReviewed, reviewers array, translations array; additionalProperties: false",
+    "Review schema includes: articleId, reviewerName, credential, role (enum: expert | advocate | bilingual), date, decision (enum: approved | changes-requested), notes; no PII beyond professional identity; additionalProperties: false",
+    "All schemas exported as both JSON Schema (draft-07) and TypeScript types from the package entry point",
+    "pnpm build && pnpm test && pnpm lint pass on the package; at least one unit test per schema validates a correct fixture and rejects a fixture missing a required provenance field"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "tasks/prevention-info-open-compliance-001.json",
+    "packages/schema/src/schemas.ts",
+    "CLAUDE.md"
+  ],
+  "output": "A merged PR introducing a TypeScript/ESM package (or module within the repo) exporting JSON Schema definitions and TypeScript types for Source, Claim, Article, Review, and Translation records, with unit tests confirming schema validation, all CI gates green.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

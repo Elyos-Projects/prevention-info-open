@@ -1,0 +1,36 @@
+{
+  "id": "prevention-info-open-hpv-013",
+  "title": "HPV: source vetting + claims + explainer set (evidence-based, vaccine-confident)",
+  "project": "prevention-info-open",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["health", "cancer-prevention", "public-health", "hpv", "content"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "HPV is the primary cause of cervical cancer and a major contributor to several other cancers; HPV vaccination is highly effective and part of the routine immunization schedule. The HPV vertical is the highest-misinformation-risk topic in this project: vaccine hesitancy is organized and active, and incorrect framing can amplify myths. Key sources are CDC/ACIP HPV vaccine recommendations and NCI/PDQ HPV cancer pages (public domain, reuse:text) and WHO HPV position papers and IARC Monographs (CC BY-NC-SA 3.0 IGO, facts-only/cite-only). Currency-sensitive items (vaccination age/dosing, cervical-screening intervals) must carry tight validUntil windows. The explainer set must be vaccine-confident, evidence-based, and must not platform debunked claims. Depends on prevention-info-open-ci-004 and prevention-info-open-review-009. Requires expert + advocate sign-off (prevention-info-open-hpv-review-014).",
+  "objective": "Execute the full HPV-vertical content pipeline: (1) vet HPV sources (CDC/ACIP, NCI PDQ, USPSTF cervical-screening context, WHO HPV position papers, IARC Monographs) and record in the registry with correct reuse flags and tight validUntil for currency-sensitive guidance; (2) extract provenanced Claim records (facts-only for WHO/IARC); (3) author vaccine-confident, evidence-based plain-language Article records from the claim set at FK grade <= 8 with 100% citation coverage, 'not medical advice' framing, and no platforming of debunked claims. All CI gates must pass before submitting for expert + advocate review.",
+  "acceptanceCriteria": [
+    "All HPV authority sources (CDC/ACIP, NCI/PDQ, USPSTF, WHO HPV position papers, IARC Monographs) recorded in the registry with correct reuse flags; CDC/NCI/USPSTF flagged reuse:text; WHO/IARC flagged reuse:facts-only; license linter passes",
+    "Currency-sensitive Claim records (vaccination age/dosing schedule, cervical-screening intervals) carry tight validUntil dates matching the guidance review cycle; staleness gate will flag these when guidance changes",
+    "Vaccine-confident framing throughout: reflects the evidence-based public-health consensus on HPV vaccine safety and efficacy; does not platform debunked claims; may name and correct common misconceptions with cited sources",
+    "No verbatim WHO/IARC text in any Claim record; all causation language constrained to cited source scope; 100% citation coverage (CI gate passes)",
+    "Plain-language Article records authored at FK grade <= 8 (CI readability gate passes); 'not medical advice / talk to a clinician' framing; government-endorsement disclaimer; no personalized screening recommendation or dosing advice",
+    "License-compatibility linter, citation-coverage, staleness, link-check, readability, and a11y CI gates all pass; draft submitted for expert + advocate review (prevention-info-open-hpv-review-014)"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "tasks/prevention-info-open-compliance-001.json",
+    "tasks/prevention-info-open-schema-002.json",
+    "tasks/prevention-info-open-reviewgate-005.json",
+    "tasks/prevention-info-open-review-009.json"
+  ],
+  "output": "A completed HPV vertical: vetted source registry entries, provenanced Claim dataset (including currency-sensitive claims with tight validUntil), and vaccine-confident plain-language Article set (structured Markdown + JSON provenance sidecars), all CI gates green, submitted for expert + advocate review in prevention-info-open-hpv-review-014.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

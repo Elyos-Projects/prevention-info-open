@@ -1,0 +1,35 @@
+{
+  "id": "prevention-info-open-i18n-016",
+  "title": "Translation pipeline + first localization with bilingual expert review",
+  "project": "prevention-info-open",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["health", "cancer-prevention", "public-health", "i18n", "translation", "content"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "translation",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "The editorial policy mandates that no machine-only translation ships: every localization requires a bilingual expert review for fidelity and a patient advocate review for clarity before publication. The first translation language will be driven by distribution-partner audience need (e.g., Spanish for many U.S. FQHCs). The translation pipeline must preserve every citation and provenance link from the source Article records; localized output must re-pass citation-coverage, readability (per-language target), and accessibility (WCAG 2.2 AA) CI gates. Depends on prevention-info-open-eval-015 (go/no-go cleared). Bilingual reviewer TO BE SECURED.",
+  "objective": "Build a translation pipeline that produces localized Article records preserving all citation/provenance links, and produce the first bilingually-reviewed localization (language TBD by partner need, default Spanish): (1) implement the i18n pipeline (locale files, frontmatter lang tag, provenance sidecar preservation); (2) produce the first localized version of the UV/sun (and optionally tobacco/HPV) explainers; (3) coordinate bilingual expert review for fidelity and patient-advocate review for clarity; (4) record both sign-offs; (5) confirm all CI gates pass for the localized output.",
+  "acceptanceCriteria": [
+    "Translation pipeline implemented: produces localized Article records with all citation/provenance links preserved (sourceIds, claimRefs, validUntil unchanged); locale files structured for future additional languages",
+    "No machine-only translation ships: a bilingual expert reviewer (fluent in both English and the target language, with health-literacy expertise) reviews the localization for accuracy and fidelity to the source Article; sign-off recorded in the signoff ledger (role: bilingual)",
+    "A patient advocate (or bilingual community reviewer) reviews the localized version for clarity, dignity, and accessibility to the target audience; sign-off recorded",
+    "Localized output re-passes: citation-coverage (100%), readability (per-language FK equivalent or comparable plain-language target), and WCAG 2.2 AA accessibility CI gates",
+    "Translation records conform to the Translation schema (articleId, lang, translator, reviewer, date, status)",
+    "At least one complete vertical (UV/sun minimum) published in the target language with both bilingual-expert and advocate sign-offs recorded"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "tasks/prevention-info-open-compliance-001.json",
+    "tasks/prevention-info-open-reviewgate-005.json",
+    "tasks/prevention-info-open-eval-015.json"
+  ],
+  "output": "A merged PR introducing the translation pipeline and the first bilingually-reviewed localization (at least the UV/sun vertical), with bilingual-expert and patient-advocate sign-offs recorded, and all CI gates green for the localized output.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}
