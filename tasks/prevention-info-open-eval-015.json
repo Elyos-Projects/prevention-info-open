@@ -1,0 +1,37 @@
+{
+  "id": "prevention-info-open-eval-015",
+  "title": "Eval harness: citation-coverage, source-faithfulness, readability, currency (go/no-go)",
+  "project": "prevention-info-open",
+  "type": "code",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["health", "cancer-prevention", "public-health", "evaluation", "quality", "ci"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "With all three verticals authored and expert + advocate signed-off (UV in M2, tobacco and HPV in M3), a formal eval harness must prove the content meets its four quality bars across the entire published corpus before distribution partner adoption (M5). The eval is a go/no-go gate: any failing bar blocks distribution until fixed. The four bars are: 100% citation coverage (every assertion has a resolvable source), source-faithfulness (sampled claims checked against the cited source - no over-claim beyond causation scope), readability (FK grade <= 8 for all articles), and currency (zero claims past validUntil). Depends on prevention-info-open-review-009, prevention-info-open-tobacco-review-012, prevention-info-open-hpv-review-014.",
+  "objective": "Build and run an eval harness that reports, across all published content: citation coverage (must be 100%), source-faithfulness (sampled-claim spot-check against cited sources, no over-claim), readability (FK grade <= 8), and currency (0 claims past validUntil). The harness acts as a go/no-go gate: any failing bar raises a blocking issue and prevents M5 distribution work from starting.",
+  "acceptanceCriteria": [
+    "Eval harness reports citation coverage across all published Article records; must be 100% (zero uncited claims); any shortfall is surfaced as a blocking issue",
+    "Source-faithfulness check: a defined sample of claims (at minimum 10% per vertical) is programmatically matched against the cited Source record and checked for over-claim (claim causation scope does not exceed source causation scope); failures are surfaced with claim ID and source ID",
+    "Readability report: FK grade computed for every Article; any article exceeding grade 8 is flagged as a blocker",
+    "Currency report: all Claim validUntil dates checked; any claim past its validUntil is flagged as a blocker; reports the percentage of in-window claims (target: 100%)",
+    "Eval produces a machine-readable report (JSON) and a human-readable summary; any blocker prevents M5 work from starting until resolved",
+    "Harness is wired into CI (optional scheduled run) and can be re-run on demand; pnpm build && pnpm test && pnpm lint pass; a credentialed expert reviews the source-faithfulness methodology and approves it"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "tasks/prevention-info-open-compliance-001.json",
+    "tasks/prevention-info-open-ci-004.json",
+    "tasks/prevention-info-open-review-009.json",
+    "tasks/prevention-info-open-tobacco-review-012.json",
+    "tasks/prevention-info-open-hpv-review-014.json"
+  ],
+  "output": "A merged PR introducing the eval harness with all four quality-bar checks (citation coverage, source-faithfulness, readability, currency), a run of the harness confirming all bars pass across the three published verticals, and a go/no-go eval report cleared for M5 distribution work to start.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

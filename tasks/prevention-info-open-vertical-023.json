@@ -1,0 +1,33 @@
+{
+  "id": "prevention-info-open-vertical-023",
+  "title": "Hepatitis B/C & liver-cancer prevention explainers",
+  "project": "prevention-info-open",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["health", "cancer-prevention", "public-health", "hepatitis", "liver-cancer", "content"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Chronic hepatitis B and C infections are leading causes of liver cancer. HBV is vaccine-preventable; HCV has effective antiviral treatments. This is a backlog vertical requiring vaccine-confident framing for HBV (similar to HPV) and careful currency management for HCV treatment guidance (rapidly evolving). Gated on M6. Key sources: CDC hepatitis pages (public domain), NCI liver cancer pages, WHO hepatitis B/C position papers (facts-only for WHO).",
+  "objective": "Execute the full hepatitis B/C vertical content pipeline following the gated expansion process: source vetting, provenanced claim extraction (facts-only for WHO), plain-language Article authoring at FK grade <= 8 with 100% citation coverage, vaccine-confident framing for HBV, 'not medical advice' framing, and expert + advocate sign-off.",
+  "acceptanceCriteria": [
+    "Gated expansion process (prevention-info-open-ops-019) approved before work begins",
+    "All hepatitis B/C authority sources (CDC, NCI, WHO) vetted and recorded in the registry with correct reuse flags; WHO flagged reuse:facts-only; license linter passes",
+    "Provenanced Claim records cover: HBV vaccine-preventable liver cancer, HCV and liver cancer risk, testing and linkage-to-care pathways (education-only); HCV treatment claims carry tight validUntil given evolving guidance",
+    "Vaccine-confident framing for HBV: reflects evidence-based public-health consensus on HBV vaccine safety and efficacy; does not platform debunked claims",
+    "Plain-language Article records authored at FK grade <= 8, 100% citation coverage, 'not medical advice / talk to a clinician' framing, no treatment prescriptions or personalized advice; all CI gates green",
+    "Expert (preventive-medicine/oncology or hepatology/gastroenterology) AND patient advocate review and sign-off recorded in the signoff ledger before publication"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/prevention-info-open-compliance-001.json",
+    "tasks/prevention-info-open-ops-019.json"
+  ],
+  "output": "A completed hepatitis B/C liver-cancer prevention vertical: vetted source registry entries, provenanced Claim dataset, and plain-language Article set, all CI gates green and expert + advocate signed-off, published via the gated expansion process.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

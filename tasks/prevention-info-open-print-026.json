@@ -1,0 +1,33 @@
+{
+  "id": "prevention-info-open-print-026",
+  "title": "Printable, clinic/library-ready handouts (accessible PDFs)",
+  "project": "prevention-info-open",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["health", "cancer-prevention", "public-health", "accessibility", "print", "content"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Distribution partners (FQHCs, libraries, community health workers) need print-ready handout versions of the reviewed content that can be printed and handed to patients or displayed in waiting rooms. Printable PDFs must be derived from expert + advocate signed-off Article content, carry the 'not medical advice' disclaimer and CC-BY-4.0 attribution, be accessible (PDF/UA or WCAG PDF techniques), and be suitable for black-and-white printing. No new health claims may be introduced. Content is derived from signed-off materials and licensed CC-BY-4.0.",
+  "objective": "Design and produce printable, clinic/library-ready accessible PDF handouts for each published vertical, derived from expert + advocate signed-off Article content with no content modifications; carry the 'not medical advice' disclaimer, CC-BY-4.0 attribution, source citations, and an accessible PDF structure (PDF/UA or equivalent).",
+  "acceptanceCriteria": [
+    "PDF handouts derived 1:1 from expert + advocate signed-off Article content; no new health claims or content modifications; 'not medical advice / talk to a clinician' disclaimer prominent on every handout",
+    "CC-BY-4.0 attribution statement and source citation list included on each handout",
+    "Accessible PDF: tagged PDF structure (headings, lists, reading order), meaningful alt text for any images, sufficient contrast (4.5:1 for normal text, readable in black-and-white print)",
+    "Print-ready: suitable for black-and-white printing at standard letter/A4 size; layout reviewed for clinic/library distribution context",
+    "At least one handout per published vertical (UV, tobacco, HPV) produced; design template documented for future verticals",
+    "Reviewed by the Maintainer for design and accessibility compliance before release"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/prevention-info-open-compliance-001.json",
+    "tasks/prevention-info-open-review-009.json"
+  ],
+  "output": "Accessible, print-ready PDF handouts for each published vertical (UV, tobacco, HPV), derived from signed-off Article content, with 'not medical advice' disclaimer, CC-BY-4.0 attribution, and accessible PDF structure.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

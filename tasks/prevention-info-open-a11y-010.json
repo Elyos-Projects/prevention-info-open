@@ -1,0 +1,34 @@
+{
+  "id": "prevention-info-open-a11y-010",
+  "title": "Accessibility + plain-language QA (WCAG 2.2 AA, readability, plain-language checklist)",
+  "project": "prevention-info-open",
+  "type": "code",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["health", "cancer-prevention", "public-health", "accessibility", "uv", "content"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "The UV/sun explainer set (prevention-info-open-author-008) must meet WCAG 2.2 AA and a plain-language checklist before expert review. While the CI accessibility gate (prevention-info-open-ci-004) runs automated WCAG checks, a dedicated QA pass validates the rendered static-site output for both automated and manual a11y criteria, confirms the Flesch-Kincaid scores meet the grade-8 target, and applies a plain-language checklist (active voice, short sentences, defined jargon, clear headings). Any issues found are fixed in the Article records and confirmed green before the expert review. Depends on prevention-info-open-author-008.",
+  "objective": "Run a full accessibility and plain-language QA pass on the rendered UV/sun explainer set: execute automated WCAG 2.2 AA checks, manually verify key a11y criteria (keyboard navigation, color contrast, alt text, heading structure), confirm FK grade <= 8 for all explainers, apply the plain-language checklist, and file a PR fixing any issues found, leaving all CI gates green.",
+  "acceptanceCriteria": [
+    "Automated WCAG 2.2 AA accessibility check (axe-core or pa11y) reports zero Level A and AA violations on the rendered UV explainer pages",
+    "Manual a11y spot-check confirms: meaningful alt text on all images/figures, logical heading hierarchy (h1 > h2 > h3), sufficient color contrast (4.5:1 for normal text), keyboard navigability of all interactive elements",
+    "Flesch-Kincaid grade <= 8 confirmed for all UV explainer articles; CI readability gate green",
+    "Plain-language checklist applied: active voice preferred, sentences <= 20 words where possible, jargon defined on first use, section headings are descriptive and scannable",
+    "All issues found during QA are fixed in the Article records and the PR; no open WCAG violations remain at merge",
+    "pnpm build && pnpm test && pnpm lint pass; all six CI quality gates green after the PR"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/prevention-info-open-author-008.json",
+    "tasks/prevention-info-open-ci-004.json",
+    "tasks/prevention-info-open-compliance-001.json"
+  ],
+  "output": "A merged PR confirming WCAG 2.2 AA compliance and plain-language quality for the UV/sun explainer set, with zero a11y violations, FK grade <= 8, and all CI gates green - the explainers ready for expert + advocate review.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

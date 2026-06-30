@@ -1,0 +1,36 @@
+{
+  "id": "prevention-info-open-author-008",
+  "title": "UV/sun plain-language explainer set (cited, FK <= 8, \"not medical advice\")",
+  "project": "prevention-info-open",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["health", "cancer-prevention", "public-health", "uv", "content"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "With the UV/sun claim set license-verified and provenanced (prevention-info-open-claims-007), plain-language explainers can be authored. Every explainer must be written exclusively from the M1 claim set - every sentence tied to at least one Claim/Source ID - and must meet the reading-level target (Flesch-Kincaid grade <= 8), carry persistent 'not medical advice / talk to a clinician' framing, and contain no personalized risk recommendation, symptom checker, or product/brand endorsement. This task is gated on a secured credentialed expert (required for the subsequent expert review in prevention-info-open-review-009). Depends on prevention-info-open-claims-007.",
+  "objective": "Author the UV/sun plain-language explainer set as structured Article records: written solely from the provenanced claim set, every sentence tied to a Claim ID (100% citation coverage), Flesch-Kincaid grade <= 8, persistent 'not medical advice / talk to a clinician or local authority' framing, government-endorsement disclaimer, and none of the non-goals (no personalized risk, no symptom checker, no product endorsement). Readability and citation-coverage CI gates must pass before submitting for expert + advocate review.",
+  "acceptanceCriteria": [
+    "Each explainer written only from the M1 UV/sun provenanced claim set; every sentence carries a reference to at least one Claim ID and its source; 100% citation coverage (CI gate passes)",
+    "Flesch-Kincaid grade <= 8 for every explainer; CI readability gate passes; aim for grade 6-8",
+    "Persistent 'not medical advice / talk to a clinician or local authority' framing present in every explainer; government-endorsement disclaimer ('derived from public sources; not affiliated with or endorsed by [agency]') included",
+    "No personalized risk or screening recommendation, no symptom checker, no dosing advice, no product or brand endorsement in any explainer",
+    "License-compatibility linter passes: no WHO/IARC text reproduced verbatim; all reusable prose derives from public-domain federal sources",
+    "Article records conform to the Article schema (notMedicalAdvice: true, claimRefs populated, readingLevel field set); all CI gates green before the draft is submitted for expert + advocate review (prevention-info-open-review-009)"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "tasks/prevention-info-open-compliance-001.json",
+    "tasks/prevention-info-open-schema-002.json",
+    "tasks/prevention-info-open-reviewgate-005.json",
+    "tasks/prevention-info-open-claims-007.json"
+  ],
+  "output": "A set of UV/sun plain-language Article records (structured Markdown with JSON provenance sidecars, conforming to the Article schema) covering the key UV cancer-prevention messages, with 100% citation coverage, FK grade <= 8, 'not medical advice' framing, all CI gates green, and the draft submitted for expert + advocate review.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

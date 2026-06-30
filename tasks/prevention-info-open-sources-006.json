@@ -1,0 +1,35 @@
+{
+  "id": "prevention-info-open-sources-006",
+  "title": "UV/sun source vetting: verify each source license + record provenance",
+  "project": "prevention-info-open",
+  "type": "data",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["health", "cancer-prevention", "public-health", "uv", "licensing", "provenance"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "No UV/sun claim may be drawn until its source is license-verified and recorded in the source registry. The editorial policy (prevention-info-open-compliance-001) and the CI license-compatibility linter (prevention-info-open-ci-004) require every source to carry: publisher, title, URL, retrieval date, jurisdiction, license + legal status, and an explicit reuse flag (text for public-domain federal sources; facts-only or cite-only for WHO/IARC CC BY-NC-SA 3.0 IGO and society/ARR sources). Aggregate statistics (SEER, CDC USCS) are recorded with version + retrieval date; no patient-level data is permitted. Depends on prevention-info-open-compliance-001, prevention-info-open-schema-002, prevention-info-open-ci-004.",
+  "objective": "Vet every candidate UV/sun authority source (Surgeon General, CDC skin-cancer guidance, NCI PDQ sun safety, USPSTF skin-cancer screening, WHO INTERSUN/UV, IARC Monographs on UV radiation, SEER/CDC USCS aggregate stats) against the editorial policy; record each in the source registry with all required fields; set the correct reuse flag; confirm license-linter passes; and reject any source that cannot be license-cleared.",
+  "acceptanceCriteria": [
+    "Every UV/sun source recorded in the registry with publisher, title, URL, retrieval date, jurisdiction, license + legal status, and the reuse flag (text for PD federal; facts-only or cite-only for WHO/IARC and society sources); only license-cleared sources are enabled",
+    "All U.S. federal sources (CDC, NCI, USPSTF, Surgeon General, SEER/CDC USCS) correctly flagged reuse:text (public domain under 17 U.S.C. §105) with a note excluding any embedded third-party copyrighted media",
+    "WHO INTERSUN/UV and IARC Monograph UV entries flagged reuse:facts-only (CC BY-NC-SA 3.0 IGO - incompatible with CC-BY-4.0 for text reuse); never marked reuse:text",
+    "Aggregate-only statistics (SEER, CDC USCS) recorded with dataset version and retrieval date; no patient-level data included",
+    "License-compatibility linter (prevention-info-open-ci-004) passes on the completed registry with zero violations",
+    "Provenance is complete for every enabled source before any UV claim is drawn in prevention-info-open-claims-007"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "tasks/prevention-info-open-compliance-001.json",
+    "tasks/prevention-info-open-schema-002.json",
+    "tasks/prevention-info-open-ci-004.json"
+  ],
+  "output": "A completed, license-linter-passing UV/sun source registry dataset (JSON records conforming to the Source schema) covering all vetted UV/sun authority sources with full provenance fields and correct reuse flags, ready for claim extraction in prevention-info-open-claims-007.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

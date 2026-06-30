@@ -1,0 +1,32 @@
+{
+  "id": "prevention-info-open-vertical-021",
+  "title": "Radon / indoor-air & lung-cancer explainer set",
+  "project": "prevention-info-open",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["health", "cancer-prevention", "public-health", "radon", "content"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Radon is the second leading cause of lung cancer in the U.S. This is a backlog vertical, gated on M6 (the gated expansion process). Key sources include EPA radon guidance (public domain), Surgeon General advisory on radon, NCI radon pages, and IARC Monograph on radon (facts-only for IARC). Follows the same full pipeline as the core verticals: source vetting, claim extraction, plain-language authoring, expert + advocate sign-off.",
+  "objective": "Execute the full radon/indoor-air vertical content pipeline following the gated expansion process: source vetting and registry entry, provenanced claim extraction (facts-only for IARC), plain-language Article authoring at FK grade <= 8 with 100% citation coverage and 'not medical advice' framing, all CI gates passing, and expert + advocate sign-off before publication.",
+  "acceptanceCriteria": [
+    "Gated expansion process (prevention-info-open-ops-019) approved before work begins",
+    "All radon authority sources (EPA, Surgeon General, NCI, IARC Monograph) vetted and recorded in the registry with correct reuse flags; IARC flagged reuse:facts-only; license linter passes",
+    "Provenanced Claim records cover: radon as a Group 1 carcinogen and second leading cause of lung cancer, radon testing and mitigation guidance (from EPA), indoor exposure sources; all causation language constrained to cited source scope",
+    "Plain-language Article records authored at FK grade <= 8, 100% citation coverage, 'not medical advice / talk to a clinician' framing, no personalized advice; all CI gates green",
+    "Expert (preventive-medicine/oncology or pulmonology) AND patient advocate review and sign-off recorded in the signoff ledger before publication"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/prevention-info-open-compliance-001.json",
+    "tasks/prevention-info-open-ops-019.json"
+  ],
+  "output": "A completed radon/indoor-air vertical: vetted source registry entries, provenanced Claim dataset, and plain-language Article set, all CI gates green and expert + advocate signed-off, published via the gated expansion process.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

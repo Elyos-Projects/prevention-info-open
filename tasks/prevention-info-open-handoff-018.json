@@ -1,0 +1,34 @@
+{
+  "id": "prevention-info-open-handoff-018",
+  "title": "Partner distributes to a real audience; aggregate outcome recorded (the deed)",
+  "project": "prevention-info-open",
+  "type": "maintenance",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["health", "cancer-prevention", "public-health", "partnership", "outcomes"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "This is the deed - the point at which Prevention-Info-Open meets Elyos's 'delivered, not merged' Definition of Shipped. The secured distribution partner (prevention-info-open-partner-017) distributes the reviewed, license-clean, accessible, expert + advocate signed-off content to a defined real audience. At least one aggregate/anonymous beneficiary-outcome signal must be recorded (comprehension gain, referral, or behavior/uptake signal). Outcome measurement is delegated to the partner; no PII flows to the repo. Depends on prevention-info-open-partner-017. This task is explicitly gated on a secured partner (verifiedNeed remains false until partner-017 completes).",
+  "objective": "Close the loop: the distribution partner distributes the reviewed content to a real defined audience; collects at least one aggregate/anonymous beneficiary-outcome signal (comprehension gain, referral/uptake, or behavior-change indicator) using the agreed instrument; and the steward records the outcome in the governance/outcomes log. Content must remain expert + advocate signed-off, provenance complete, and CI gates green at time of distribution.",
+  "acceptanceCriteria": [
+    "The distribution partner distributes the reviewed, expert + advocate signed-off content to a defined real audience (audience definition recorded: geography, setting, size estimate)",
+    "At least one aggregate/anonymous beneficiary-outcome signal is collected and recorded: pre/post comprehension gain, HPV-vaccine referral or intent signal, quit-line referral, sun-safe behavior change indicator, or equivalent; no PII flows to the repo",
+    "Outcome data is aggregate and de-identified, owned by the partner, and recorded in the governance/outcomes log as a summary (not raw data)",
+    "Content at time of distribution: all CI gates green, expert + advocate sign-offs current, provenance complete, no claims past validUntil",
+    "Governance/outcomes log updated with: partner name, distribution setting, audience, date, outcome instrument used, outcome summary (aggregate/anonymous), and steward confirmation",
+    "Project-level Definition of Shipped met; deed recorded in the Elyos outcomes register"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/prevention-info-open-partner-017.json",
+    "tasks/prevention-info-open-eval-015.json",
+    "CLAUDE.md"
+  ],
+  "output": "A governance/outcomes log entry documenting the real-audience distribution, the aggregate/anonymous beneficiary-outcome signal, and confirmation that the project-level Definition of Shipped is met - the deed.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

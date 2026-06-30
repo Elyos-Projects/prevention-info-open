@@ -1,0 +1,33 @@
+{
+  "id": "prevention-info-open-feed-027",
+  "title": "Guidance-change watch feed (authority-update monitoring)",
+  "project": "prevention-info-open",
+  "type": "code",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["health", "cancer-prevention", "public-health", "monitoring", "maintenance", "ci"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "The re-verification cadence (prevention-info-open-ops-019) requires a trigger on any known major guidance change from an authority source (e.g., CDC, ACIP, USPSTF, NCI, WHO). Without an automated watch feed, the maintenance rotation must manually poll dozens of authority sources. A guidance-change watch feed monitors authority source pages and feeds alerts to the maintenance rotation when changes are detected, triggering the re-verification and re-sign-off process for affected claims. This is a pure tooling task (riskTier:low) - no health content is generated.",
+  "objective": "Build a guidance-change watch feed: a scheduled CI job or service that monitors defined authority source URLs for content changes (using HTTP ETag/Last-Modified headers, RSS/Atom feeds where available, or page-hash comparison), generates alerts when changes are detected, and surfaces them to the maintenance rotation so the re-verification process can be triggered for affected Claim records.",
+  "acceptanceCriteria": [
+    "Watch feed monitors all authority source URLs recorded in the Source registry with a defined polling interval (at minimum weekly); uses HTTP ETag/Last-Modified headers or page-hash comparison to detect changes",
+    "RSS/Atom feeds consumed where available from authority sources (e.g., CDC, NCI) for faster change detection",
+    "Alerts generated when a monitored source changes: alert includes source ID, URL, detection date, and the set of Claim records citing that source (so the maintenance rotation knows what may need re-verification)",
+    "Alert delivery mechanism documented (e.g., GitHub issue created, email notification, or CI report); alerts do not require a manual polling step from the rotation",
+    "Feed tooling has no access to health content data beyond Source registry records; generates no health claims",
+    "pnpm build && pnpm test && pnpm lint pass; at least one integration test validates feed behavior against a mock source URL"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/prevention-info-open-ci-004.json",
+    "tasks/prevention-info-open-ops-019.json"
+  ],
+  "output": "A merged PR introducing the guidance-change watch feed (scheduled monitoring of authority source URLs with change-detection alerts), wired into the maintenance rotation workflow, with all CI gates green.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

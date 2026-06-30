@@ -1,0 +1,33 @@
+{
+  "id": "prevention-info-open-audio-025",
+  "title": "Read-aloud audio + text-aligned narration (accessibility)",
+  "project": "prevention-info-open",
+  "type": "code",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["health", "cancer-prevention", "public-health", "accessibility", "audio", "content"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Read-aloud audio with text-aligned narration extends accessibility to low-vision users and low-health-literacy audiences who benefit from hearing content read aloud. This is a backlog accessibility feature, derived from already-expert + advocate signed-off content. Audio must be derived from approved Article content only; no new health claims may be introduced in the narration. WCAG 2.2 AA requires accessible audio players and transcripts. The audio pipeline must not introduce any content modifications that would require re-review.",
+  "objective": "Build a read-aloud audio pipeline that produces accessible audio narrations of approved Article content with text alignment (highlight-on-play or synchronized transcript), accessible HTML5 audio players, and WCAG 2.2 AA compliance; audio content is derived 1:1 from the signed-off Article text with no modifications.",
+  "acceptanceCriteria": [
+    "Audio narrations derived 1:1 from expert + advocate signed-off Article text; no new health claims, no modifications to the approved content in the audio",
+    "Text-aligned narration: audio player supports synchronized highlighting or an accessible transcript is provided alongside each audio file",
+    "Accessible HTML5 audio players with WCAG 2.2 AA compliance: keyboard navigable, labeled controls, captions/transcripts available, color-contrast compliant controls",
+    "Audio pipeline produces output without introducing content changes that would require re-review; if any text is altered for narration clarity, changes are flagged for content-team approval",
+    "pnpm build && pnpm test && pnpm lint pass; a11y CI gate passes on pages with audio players",
+    "Audio files are served as static assets (no streaming server); file size and format documented"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/prevention-info-open-compliance-001.json",
+    "tasks/prevention-info-open-ci-004.json"
+  ],
+  "output": "A merged PR introducing the read-aloud audio pipeline with text-aligned narration and accessible players, all CI gates green, producing accessible audio versions of the approved Article content.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

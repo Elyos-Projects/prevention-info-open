@@ -1,0 +1,34 @@
+{
+  "id": "prevention-info-open-reviewgate-005",
+  "title": "Expert + patient-advocate review workflow + signoff ledger spec",
+  "project": "prevention-info-open",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["health", "cancer-prevention", "public-health", "governance", "content"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "The editorial policy (prevention-info-open-compliance-001) mandates a two-signature human gate - credentialed expert plus patient advocate - before any public-facing content can publish. This task specifies the operational workflow for that gate: how reviews are requested, what the reviewer checklist covers, how sign-offs are recorded in a machine-readable ledger, and what triggers a re-verification. The signoff ledger must record reviewer credential, role, date, and decision without capturing PII beyond consented professional identity. Depends on prevention-info-open-compliance-001.",
+  "objective": "Write the review-workflow and signoff-ledger specification that governs all content reviews from M2 onward: the two-signature gate (expert + advocate), the reviewer-credential record, the JSON signoff-ledger schema (reviewer, credential, role, date, decision, notes), the per-vertical reviewer checklist (including the HPV vaccine-confidence framing check), and the re-verification cadence trigger (interval + on-guidance-change).",
+  "acceptanceCriteria": [
+    "Defines the two-signature gate: a credentialed preventive-medicine/oncology physician plus the vertical specialist (e.g., dermatologist for UV) AND a patient advocate must both approve before any public-facing content publishes",
+    "Specifies the JSON signoff-ledger schema: fields reviewer, credential, role (enum: expert | advocate | bilingual), date, decision (enum: approved | changes-requested), notes; additionalProperties: false; no PII beyond reviewer's professional identity by consent",
+    "Documents the reviewer checklist for each role: expert checks accuracy, safety, and causation scope; advocate checks framing, clarity, and dignity; HPV review includes an explicit vaccine-confidence / non-hesitancy framing check",
+    "Defines the re-verification cadence trigger: a defined re-check interval (e.g., every 6-12 months) AND a trigger on any known major guidance change from an authority source; stale content is withheld until re-verified and re-signed-off",
+    "Specifies how reviewer credentials are recorded and consented; no PII beyond professional identity appears in the ledger or repo",
+    "Reviewed and signed off by a credentialed expert and a patient advocate (recorded in the ledger once those roles are secured)"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "tasks/prevention-info-open-compliance-001.json",
+    "CLAUDE.md"
+  ],
+  "output": "A policy document specifying the expert + advocate review workflow, the signoff-ledger JSON schema, per-role reviewer checklists (including the HPV vaccine-confidence framing check), and the re-verification cadence - the governance contract that M2+ content tasks and the M6 re-verification cadence implement.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

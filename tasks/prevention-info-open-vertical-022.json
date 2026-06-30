@@ -1,0 +1,32 @@
+{
+  "id": "prevention-info-open-vertical-022",
+  "title": "Diet/obesity & physical-activity prevention explainers",
+  "project": "prevention-info-open",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["health", "cancer-prevention", "public-health", "diet", "obesity", "physical-activity", "content"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "Diet, obesity, and physical inactivity are established modifiable cancer-risk factors with more complex and nuanced evidence than tobacco, HPV, or UV. This is a backlog vertical requiring careful consensus-only framing to avoid over-claiming. Gated on M6. Key sources: NCI diet and cancer pages, WCRF/AICR cancer prevention recommendations (license TBD - verify before use), CDC physical activity guidance (public domain), IARC Monograph on body fatness. The consensus-only framing constraint is especially important here given ongoing debates in nutrition science.",
+  "objective": "Execute the full diet/obesity/physical-activity vertical content pipeline following the gated expansion process, with strict consensus-only framing: source vetting and registry entry (verify WCRF/AICR license before use), provenanced claim extraction, plain-language Article authoring at FK grade <= 8 with 100% citation coverage, 'not medical advice' framing, consensus-only causation language, and expert + advocate sign-off.",
+  "acceptanceCriteria": [
+    "Gated expansion process (prevention-info-open-ops-019) approved before work begins; WCRF/AICR license verified and reuse flag set before any claim is drawn from that source",
+    "All sources vetted and recorded in the registry with correct reuse flags; license linter passes",
+    "Provenanced Claim records use consensus-only causation language (based on settled evidence from NCI, CDC, WCRF/AICR where license allows); no claims exceed the cited source's causation scope; no claims based on contested or preliminary nutrition science",
+    "Plain-language Article records authored at FK grade <= 8, 100% citation coverage, 'not medical advice' framing, no personalized diet/exercise prescriptions; all CI gates green",
+    "Expert (preventive-medicine/oncology with nutrition expertise) AND patient advocate review and sign-off recorded in the signoff ledger; consensus-only framing confirmed in review"
+  ],
+  "resources": [
+    "PLAN.md",
+    "tasks/prevention-info-open-compliance-001.json",
+    "tasks/prevention-info-open-ops-019.json"
+  ],
+  "output": "A completed diet/obesity/physical-activity vertical: vetted source registry entries, provenanced Claim dataset (consensus-only), and plain-language Article set, all CI gates green and expert + advocate signed-off, published via the gated expansion process.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "prevention-info-open-tobacco-011",
+  "title": "Tobacco: source vetting + provenanced claims + plain-language explainer set",
+  "project": "prevention-info-open",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["health", "cancer-prevention", "public-health", "tobacco", "content"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "Tobacco use is the largest single modifiable cause of cancer mortality. Following the UV/sun pipeline proven in M1-M2, the tobacco vertical requires: source vetting (Surgeon General reports, CDC tobacco, NCI tobacco-control pages, USPSTF - all public domain; WHO FCTC and IARC Monographs on tobacco as facts-only/cite-only), provenanced claim extraction, and plain-language explainer authoring at FK grade <= 8, 100% citation coverage, and 'not medical advice' framing. Coverage includes: smoking, smokeless tobacco, secondhand smoke, and vaping/e-cigarettes (scoped to what CDC/Surgeon General explicitly state, with tight currency windows given evolving guidance). Depends on prevention-info-open-ci-004 and prevention-info-open-review-009 (UV pipeline proven). Requires expert + advocate sign-off (prevention-info-open-tobacco-review-012).",
+  "objective": "Execute the full tobacco-vertical content pipeline in one task: (1) vet tobacco authority sources against the editorial policy and record in the registry with correct reuse flags; (2) extract provenanced Claim records (facts-only for WHO/IARC); (3) author plain-language Article records from the claim set at FK grade <= 8 with 100% citation coverage, 'not medical advice' framing, and no non-goals (no personalized advice, no product endorsement). All CI gates must pass before submitting for expert + advocate review.",
+  "acceptanceCriteria": [
+    "All tobacco authority sources (Surgeon General reports, CDC tobacco pages, NCI tobacco-control, USPSTF tobacco screening, IARC Monograph on tobacco) recorded in the registry with publisher, title, URL, retrieval date, license, reuse flag, lastVerified, and validUntil; license linter passes",
+    "WHO/IARC tobacco sources flagged reuse:facts-only; no verbatim WHO/IARC text in any Claim record; all Claim causation language constrained to cited source scope",
+    "Tobacco Claim records cover: smoking and lung cancer, secondhand smoke, smokeless tobacco, vaping/e-cigarettes (scoped to CDC/Surgeon General guidance with appropriate currency windows); 100% citation coverage (CI gate passes)",
+    "Plain-language Article records authored from the tobacco claim set; FK grade <= 8 (CI readability gate passes); 'not medical advice / talk to a clinician' and government-endorsement disclaimer present; no personalized risk recommendation or product endorsement",
+    "License-compatibility linter, citation-coverage, staleness, link-check, readability, and a11y CI gates all pass before submitting for review",
+    "Draft submitted to expert + advocate review (prevention-info-open-tobacco-review-012) with all CI gates green"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "tasks/prevention-info-open-compliance-001.json",
+    "tasks/prevention-info-open-schema-002.json",
+    "tasks/prevention-info-open-reviewgate-005.json",
+    "tasks/prevention-info-open-review-009.json"
+  ],
+  "output": "A completed tobacco vertical: vetted source registry entries, provenanced Claim dataset, and plain-language Article set (structured Markdown + JSON provenance sidecars), all CI gates green, submitted for expert + advocate review in prevention-info-open-tobacco-review-012.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

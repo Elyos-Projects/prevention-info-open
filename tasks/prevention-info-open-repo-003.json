@@ -1,0 +1,33 @@
+{
+  "id": "prevention-info-open-repo-003",
+  "title": "Repo + pnpm/TS/ESM + CI (build/test/lint) + static-site scaffolding",
+  "project": "prevention-info-open",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["health", "cancer-prevention", "public-health", "infrastructure", "ci"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Prevention-Info-Open needs a working TypeScript/ESM monorepo skeleton with pnpm workspaces before any schema, CI gate, or content tooling can be built. Per CLAUDE.md, the stack is TypeScript + ESM + pnpm workspaces; pnpm build && pnpm test && pnpm lint must pass. The static site (no server, no accounts, no telemetry) needs a scaffolded publish pipeline so that later tasks can add content and accessibility gates without first wiring up infra. This task has no dependencies and should be started immediately.",
+  "objective": "Bootstrap the repo with: pnpm workspaces configuration, TypeScript/ESM toolchain (tsconfig, build, lint, test runner), a minimal static-site scaffolding (output directory structure, a stub index page), GitHub Actions CI running build/test/lint on every PR, and signed-commit (DCO) enforcement. No health content or CI quality gates yet - those come in prevention-info-open-ci-004.",
+  "acceptanceCriteria": [
+    "pnpm workspaces configured; pnpm build && pnpm test && pnpm lint all pass from the repo root on a clean clone",
+    "TypeScript strict mode enabled; ESM output (type: module in package.json); no CommonJS entry points",
+    "GitHub Actions CI runs build/test/lint on every PR targeting main; CI must be green on the scaffold",
+    "Static-site output directory structure in place (e.g., dist/ or site/) with a stub index.html and a placeholder for content; no server, no accounts, no analytics or telemetry included",
+    "DCO sign-off enforced on commits (git commit -s); CONTRIBUTING.md documents the requirement",
+    "Code licensed MIT; a LICENSE file is present; README references PLAN.md and TASKS.md"
+  ],
+  "resources": [
+    "PLAN.md",
+    "README.md",
+    "CLAUDE.md"
+  ],
+  "output": "A merged PR introducing the pnpm/TS/ESM monorepo skeleton, GitHub Actions CI, and static-site scaffolding with all gates green, ready for prevention-info-open-schema-002 and prevention-info-open-ci-004 to build on.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}
