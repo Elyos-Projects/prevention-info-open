@@ -30,7 +30,7 @@ turns that authoritative-but-inaccessible corpus into **clear, sourced, openly-l
 translatable** explainers a non-expert can trust and act on.
 
 **The single most important design fact is that health accuracy and source-license discipline are
-safety-critical, not editorial niceties.** This project sits inside Elyos's **cancer track**, whose
+safety-critical, not editorial niceties.** This project sits inside Hee-Lee Oss's **cancer track**, whose
 **binding guardrails** (see *Data, licensing & compliance*) govern every task: **open-access /
 aggregate / de-identified data only** (no controlled-access or identifiable patient data ever);
 **per-source license verification** before any reuse; **no medical advice** — all output is
@@ -53,7 +53,7 @@ and cite them, and never paste NC/SA-licensed text into a CC-BY output.** This r
 
 **Honesty note: no distribution partner, pilot audience, or credentialed reviewer is yet secured.**
 Every delivery-dependent task is marked `requestor: TO BE SECURED` with `verifiedNeed: false`. The
-project is **not "shipped" on merge**; per Elyos's "delivered, not merged" bar it is shipped only when
+project is **not "shipped" on merge**; per Hee-Lee Oss's "delivered, not merged" bar it is shipped only when
 a real partner puts the reviewed content in front of a real audience and an outcome is recorded
 (§4, §8). Outreach is **time-boxed, not open-ended** (below), with a **build-vs-mothball/pivot
 decision rule** if the dates slip — so we never ship unreviewed or unwanted health content to no one.
@@ -270,7 +270,7 @@ content/data: **CC-BY-4.0**.
 
 ## Data, licensing & compliance
 
-> **THIS SECTION IS BINDING AND LEADS THE PLAN.** It encodes the Elyos **cancer-track guardrails**.
+> **THIS SECTION IS BINDING AND LEADS THE PLAN.** It encodes the Hee-Lee Oss **cancer-track guardrails**.
 > Any conflict between this section and a convenience elsewhere is resolved in favor of this section.
 
 **Cancer-track guardrails (binding, non-negotiable):**
@@ -388,7 +388,7 @@ rule, executive summary). M5 is **blocked** until a distribution partner is secu
 ## Work breakdown
 
 The itemized, schema-mapped backlog lives in **`TASKS.md`** — ~20 tasks across M0–M6, each mapped to
-the Elyos Task JSON schema, with per-milestone task tables, acceptance criteria for the key tasks, a
+the Hee-Lee Oss Task JSON schema, with per-milestone task tables, acceptance criteria for the key tasks, a
 Definition of Done per milestone, a backlog of future verticals/languages, and a complete schema-valid
 example Task JSON for the first M0 task. Highlights: M0 stands up the **compliance/CI/schema/policy**
 foundation; M1–M3 build the **license-verified, expert-reviewed** content vertical-by-vertical; M4
@@ -427,8 +427,8 @@ Reviewer rotation and the signoff ledger are defined in M0 (review-gate spec) an
   per-source license verification.)*
 - **Credentialed reviewers + patient advocate** — **TO BE SECURED** (hard dependency for M2+).
 - **Distribution partner + steward** — **TO BE SECURED** (hard dependency for M5).
-- **Elyos pieces:** Task schema (`packages/schema`), CLAUDE.md work rules, good-deed definition + risk
-  tiers, governance/proposals, the registry. Reuses Elyos CI/governance conventions.
+- **Hee-Lee Oss pieces:** Task schema (`packages/schema`), CLAUDE.md work rules, good-deed definition + risk
+  tiers, governance/proposals, the registry. Reuses Hee-Lee Oss CI/governance conventions.
 - **Tooling:** pnpm/TS/ESM toolchain; a readability scorer (Flesch–Kincaid), link-checker, JSON-Schema
   validator, and the custom license-compatibility/citation-coverage/staleness linters (built in M0).
 - **Translation:** community/bilingual reviewers + the i18n pipeline (M4); no machine-only translation
@@ -474,7 +474,7 @@ Reviewer rotation and the signoff ledger are defined in M0 (review-gate spec) an
 - **Abuse/misuse prevention.** Clear "not medical advice" framing; refusal to host personalized/triage
   features; HPV vaccine-confidence framing guard; an explicit license + attribution notice that the
   content may be reused but **not** misrepresented as official agency guidance. Misuse for harm (anti-
-  vax repackaging) is mitigated by framing + sourcing, and flagged per Elyos refusal guardrails.
+  vax repackaging) is mitigated by framing + sourcing, and flagged per Hee-Lee Oss refusal guardrails.
 - **Out-of-bounds data.** Hard prohibition on ingesting controlled-access, patient-level, identifiable,
   or genomic data — enforced by scope and review.
 
@@ -520,10 +520,10 @@ Reviewer rotation and the signoff ledger are defined in M0 (review-gate spec) an
 
 ## References
 
-- `C:\code\elyos\CLAUDE.md` — Elyos work rules, lanes, quality bar, refusal guardrails.
-- `C:\code\elyos\docs\good-deed-definition.md` — the 5 criteria + risk tiers.
-- `C:\code\elyos\packages\schema\src\schemas.ts` — the Task JSON schema (TASKS.md maps to it).
-- `C:\code\elyos\planning\ROADMAP.md` — portfolio + **Track 8 cancer-track binding guardrails**.
+- `C:\code\hee-lee-oss\CLAUDE.md` — Hee-Lee Oss work rules, lanes, quality bar, refusal guardrails.
+- `C:\code\hee-lee-oss\docs\good-deed-definition.md` — the 5 criteria + risk tiers.
+- `C:\code\hee-lee-oss\packages\schema\src\schemas.ts` — the Task JSON schema (TASKS.md maps to it).
+- `C:\code\hee-lee-oss\planning\ROADMAP.md` — portfolio + **Track 8 cancer-track binding guardrails**.
 - Authoritative source families (to be per-source license-verified in M1/M3): U.S. Surgeon General
   reports; CDC (tobacco, HPV/ACIP, skin cancer); NCI / PDQ; USPSTF recommendations; WHO position
   papers + INTERSUN/UV; IARC Monographs (tobacco, UV, HPV); aggregate statistics from SEER, CDC
@@ -597,7 +597,7 @@ this plan (and to `TASKS.md`). Each is concrete and reflected in the text above.
 ## Review sign-off
 
 **Reviewer:** Drafting engineer/TPM (self-review pass) · **Date:** 2026-06-28 · **Scope:** completeness
-against the 17-section spec, correctness against Elyos rules + cancer-track guardrails, schema-validity
+against the 17-section spec, correctness against Hee-Lee Oss rules + cancer-track guardrails, schema-validity
 of TASKS.md.
 
 **Completeness check.** All 17 required H2 sections present and in spec order (Executive summary →

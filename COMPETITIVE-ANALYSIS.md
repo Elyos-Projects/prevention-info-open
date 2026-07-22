@@ -180,7 +180,7 @@ reuse, localize, and adapt.* Authority + openness + plain-language + reusability
    changes — vs. ECAC's multi-year cadence.
 5. **Myth-resistant, vaccine-confidence-checked framing** as a reviewed, sourced feature.
 6. **Compliance-and-license discipline in CI** (license-contamination linter, citation-coverage gate) —
-   a reusable safety asset other Elyos health deeds can adopt.
+   a reusable safety asset other Hee-Lee Oss health deeds can adopt.
 
 ---
 
@@ -246,7 +246,7 @@ none of the below removes a human gate. **Where Claude helps (always human-verif
 
 **Reusable engine (the big one): a "vetted-health-info engine."** The source-registry +
 license-compatibility linter + citation-coverage gate + provenance/claim schema + currency/staleness gate
-+ readability/a11y gates are **domain-agnostic**. Factor them into a shared Elyos package so any
++ readability/a11y gates are **domain-agnostic**. Factor them into a shared Hee-Lee Oss package so any
 health/public-information deed inherits "no source, no claim; no NC/SA contamination; no stale claim;
 expert-gated." This is the highest-leverage perpendicular outcome.
 
